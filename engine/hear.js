@@ -35,7 +35,7 @@ const pct = (t) => (t.match(PCT) ? +t.match(PCT)[1] : null);
 const months = (t) => (t.match(MONTHS) ? +t.match(MONTHS)[1] : t.match(YEARS) ? +t.match(YEARS)[1] * 12 : null);
 const days = (t) => (t.match(DAYS) ? +t.match(DAYS)[1] : t.match(MONTHS) ? +t.match(MONTHS)[1] * 30 : null);
 
-const NO = '(?:no|zero|0|without|not any|never|nahi|nahin|nahi+n?|bina|koi .{0,24}nahi|नहीं|बिना|शून्य|ज़ीरो|जीरो|free|nil|waived?|maaf|माफ)';
+const NO = '(?:no|zero|(?<![\\d.])0(?![\\d.])|without|not any|never|nahi|nahin|nahi+n?|bina|koi .{0,24}nahi|नहीं|बिना|शून्य|ज़ीरो|जीरो|free|nil|waived?|maaf|माफ)';
 const near = (a, b, gap = 28) => new RegExp(`${a}.{0,${gap}}${b}|${b}.{0,${gap}}${a}`);
 const CHARGE = '(?:charges?|fees?|cost|deductions?|kharcha|katega|katauti|चार्ज|फीस|कटौती|खर्च)';
 

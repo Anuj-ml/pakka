@@ -27,3 +27,8 @@ test('every verdict on the practice pitches also has a Hindi sentence', () => {
   const pitches = JSON.parse(readFileSync(new URL('../voice/pitches.json', import.meta.url)));
   for (const [id, p] of Object.entries(pitches)) for (const l of p.lines) for (const c of hear(l, S[p.paper ?? id].document_type)) { const j = judge(c, S[p.paper ?? id]); assert.ok(j.paperHi && !/undefined|NaN|null/.test(j.paperHi + j.paper), `${id}: ${l} -> ${j.paperHi}`); }
 });
+
+test('the zeros inside a figure are not a promise of "no fee"', () => {
+  for (const said of ['The processing fee is just 1000 rupees.', 'Processing fee is 1,500']) assert.equal(hear(said, 'loan_offer')[0].intent, 'fee_is', said);
+  assert.equal(hear('There is 0 processing fee', 'loan_offer')[0].intent, 'no_fees');
+});
