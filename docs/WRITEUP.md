@@ -16,6 +16,10 @@
 
 **What this does not prove.** The papers are invented and share eight layouts. We wrote the promise lines ourselves. The practice voices are synthetic and the room was silent; accents, noise and people talking over each other will lower the score. The launch film shows the app playing its practice pitches, where the words come from the script, not from a live microphone. The insurance estimate applies the room limit to the whole bill, which real policies soften. Pakka does arithmetic, not legal or medical advice.
 
-**Speed, cost, quantisation.** `patram/patram_gpu.ipynb` measures these on a stated GPU. Not yet run.
+**Per field.** Patram read every value of every field right except one: the amount disbursed on one loan offer (9 of 10), which it left blank. `npm run eval` prints the table for all 36 fields. Hospital bill lines: name, date, quantity, rate and amount all correct (68 or 69 of each). OCR got 27 to 30 of them.
+
+**Speed, cost, quantisation.** In BharatGen's Playground, Extract read 45 pages in 15.8 s (about 171 pages a minute; GPU not disclosed). Response time on our own GPU, cost per 1,000 pages and the effect of quantisation are **not measured**: `patram/patram_gpu.ipynb` measures them on a stated GPU but has not been run.
 
 **Privacy.** The server listens on this computer only, stores no audio and no papers, and keeps keys out of the browser. With Groq or the browser's speech service, audio leaves the device; the screen says which is in use. The app asks users to tell people it is listening.
+
+**Links.** Code: https://github.com/Anuj-ml/pakka . Live demo: https://anuj-ml.github.io/pakka/app/ . The demo has no server, so reading your own paper goes through BharatGen's Playground by hand, and live listening uses the browser's speech service.

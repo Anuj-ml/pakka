@@ -23,6 +23,152 @@
    "real number exact": "27/40"
   }
  },
+ "perField": {
+  "loan_offer.document_type": {
+   "Patram 1.5": "10/10",
+   "OCR + patterns": "10/10"
+  },
+  "loan_offer.loan_amount": {
+   "Patram 1.5": "10/10",
+   "OCR + patterns": "7/10"
+  },
+  "loan_offer.interest_rate": {
+   "Patram 1.5": "10/10",
+   "OCR + patterns": "10/10"
+  },
+  "loan_offer.tenure_months": {
+   "Patram 1.5": "10/10",
+   "OCR + patterns": "10/10"
+  },
+  "loan_offer.emi": {
+   "Patram 1.5": "10/10",
+   "OCR + patterns": "7/10"
+  },
+  "loan_offer.amount_disbursed": {
+   "Patram 1.5": "9/10",
+   "OCR + patterns": "7/10"
+  },
+  "hospital_bill.document_type": {
+   "Patram 1.5": "10/10",
+   "OCR + patterns": "10/10"
+  },
+  "hospital_bill.admission_date": {
+   "Patram 1.5": "10/10",
+   "OCR + patterns": "10/10"
+  },
+  "hospital_bill.discharge_date": {
+   "Patram 1.5": "10/10",
+   "OCR + patterns": "10/10"
+  },
+  "hospital_bill.items[].name": {
+   "Patram 1.5": "68/68",
+   "OCR + patterns": "27/68"
+  },
+  "hospital_bill.items[].date": {
+   "Patram 1.5": "69/69",
+   "OCR + patterns": "30/69"
+  },
+  "hospital_bill.items[].quantity": {
+   "Patram 1.5": "69/69",
+   "OCR + patterns": "29/69"
+  },
+  "hospital_bill.items[].rate": {
+   "Patram 1.5": "69/69",
+   "OCR + patterns": "28/69"
+  },
+  "hospital_bill.items[].amount": {
+   "Patram 1.5": "69/69",
+   "OCR + patterns": "28/69"
+  },
+  "hospital_bill.printed_total": {
+   "Patram 1.5": "10/10",
+   "OCR + patterns": "8/10"
+  },
+  "hospital_bill.amount_payable": {
+   "Patram 1.5": "10/10",
+   "OCR + patterns": "9/10"
+  },
+  "insurance_policy.document_type": {
+   "Patram 1.5": "10/10",
+   "OCR + patterns": "10/10"
+  },
+  "insurance_policy.sum_insured": {
+   "Patram 1.5": "10/10",
+   "OCR + patterns": "10/10"
+  },
+  "insurance_policy.annual_premium": {
+   "Patram 1.5": "10/10",
+   "OCR + patterns": "6/10"
+  },
+  "insurance_policy.room_rent_limit_per_day": {
+   "Patram 1.5": "3/3",
+   "OCR + patterns": "3/3"
+  },
+  "insurance_policy.copay_percent": {
+   "Patram 1.5": "2/2",
+   "OCR + patterns": "1/2"
+  },
+  "insurance_policy.deductible": {
+   "Patram 1.5": "7/7",
+   "OCR + patterns": "7/7"
+  },
+  "insurance_policy.waiting_period_months": {
+   "Patram 1.5": "5/5",
+   "OCR + patterns": "4/5"
+  },
+  "job_offer.document_type": {
+   "Patram 1.5": "10/10",
+   "OCR + patterns": "10/10"
+  },
+  "job_offer.annual_ctc": {
+   "Patram 1.5": "10/10",
+   "OCR + patterns": "10/10"
+  },
+  "job_offer.components[].name": {
+   "Patram 1.5": "44/44",
+   "OCR + patterns": "38/44"
+  },
+  "job_offer.components[].annual_amount": {
+   "Patram 1.5": "44/44",
+   "OCR + patterns": "39/44"
+  },
+  "job_offer.bond_amount": {
+   "Patram 1.5": "5/5",
+   "OCR + patterns": "4/5"
+  },
+  "job_offer.bond_months": {
+   "Patram 1.5": "5/5",
+   "OCR + patterns": "5/5"
+  },
+  "job_offer.notice_days_employee": {
+   "Patram 1.5": "10/10",
+   "OCR + patterns": "10/10"
+  },
+  "job_offer.notice_days_company": {
+   "Patram 1.5": "10/10",
+   "OCR + patterns": "10/10"
+  },
+  "loan_offer.insurance_premium": {
+   "Patram 1.5": "7/7",
+   "OCR + patterns": "4/7"
+  },
+  "loan_offer.other_charges": {
+   "Patram 1.5": "5/5",
+   "OCR + patterns": "4/5"
+  },
+  "loan_offer.prepayment_charge_percent": {
+   "Patram 1.5": "2/2",
+   "OCR + patterns": "2/2"
+  },
+  "loan_offer.processing_fee": {
+   "Patram 1.5": "4/4",
+   "OCR + patterns": "1/4"
+  },
+  "hospital_bill.advance_paid": {
+   "Patram 1.5": "4/4",
+   "OCR + patterns": "3/4"
+  }
+ },
  "misses": {
   "Patram 1.5": [
    [

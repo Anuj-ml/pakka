@@ -12,7 +12,7 @@ const readers = { 'Patram 1.5': read(file ?? 'test/patram.json'), 'OCR + pattern
 const norm = (v) => (v == null || /^(no limit|none|nil|)$/i.test(String(v).trim()) ? null : /\/|[a-z]{4}/i.test(String(v)) && !/₹|%|month|day|year|p\.a/i.test(String(v)) ? String(v).toLowerCase().trim() : num(v) || null);
 const flat = (o, at = '') => Object.entries(o ?? {}).flatMap(([k, v]) => (Array.isArray(v) ? v.flatMap((x, i) => flat(x, `${at}${k}.${i}.`)) : [[at + k, k === 'document_type' ? v : norm(v)]]));
 
-const table = {}, misses = {};
+const table = {}, misses = {}, fields = {};
 for (const [name, got] of Object.entries(readers)) {
   if (got.length !== truth.length) throw new Error(`${name}: ${got.length} papers, expected ${truth.length}`);
   let facts = 0, right = 0, wrong = 0, blank = 0, made = 0, want = 0, found = 0, hit = 0, head = 0, exact = 0;
@@ -23,6 +23,7 @@ for (const [name, got] of Object.entries(readers)) {
       const g = b[k] ?? null;
       if (v == null) { if (g != null) { made++; misses[name].push([t.id, k, v, g]); } continue; }
       facts++;
+      const f = (fields[`${t.facts.document_type}.${k.replace(/\.\d+\./, '[].')}`] ??= {}); const c = (f[name] ??= [0, 0]); c[0] += g === v; c[1]++;
       if (g === v) right++; else { g == null ? blank++ : wrong++; misses[name].push([t.id, k, v, g]); }
     }
     const x = seeThrough(t.facts), y = seeThrough(got[i]);
@@ -34,5 +35,7 @@ for (const [name, got] of Object.entries(readers)) {
   table[name] = { papers: truth.length, facts, 'facts right %': pc(right, facts), wrong, blank, 'made up': made, 'traps caught %': pc(hit, want), 'alarms that were true %': pc(hit, found), 'real number exact': `${exact}/${head}` };
 }
 console.table(table);
-if (!file) writeFileSync('results/score.json', JSON.stringify({ table, misses }, null, 1));
+const perField = Object.fromEntries(Object.entries(fields).map(([k, f]) => [k, Object.fromEntries(Object.entries(f).map(([n, [r, all]]) => [n, `${r}/${all}`]))]));
+console.table(perField);
+if (!file) writeFileSync('results/score.json', JSON.stringify({ table, perField, misses }, null, 1));
 if (process.argv.includes('-v')) console.log(misses['Patram 1.5']);
