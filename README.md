@@ -1,4 +1,6 @@
 # Pakka?
+
+**Live app:** https://anuj-ml-pakka.hf.space/app/ (Patram 1.5 reads your own paper there; the free GPU allows a few pages per visitor per day).
 Is what they're saying actually in the paper? Before you sign for a loan, a policy or a job, leave your phone on the table. Pakka listens to the person selling it and looks up each promise in the paper you were given.
 
 > "There are no hidden charges, I promise." **Not pakka.** ₹9,240 is cut before the money reaches you.

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { seeThrough, yearlyRate, num, asFacts } from './truth.js';
+import { seeThrough, yearlyRate, num, asFacts, readJson } from './truth.js';
 
 const codes = (r) => r.traps.map((t) => t.code).sort();
 
@@ -73,4 +73,11 @@ test('a page is understood in either shape Patram answers in', () => {
   assert.deepEqual(asFacts({ pages: [{ document_type: 'loan_offer', loan_offer: { emi: '5,167' }, job_offer: null }] }), want);
   assert.equal(asFacts({ hello: 1 }), null);
   assert.equal(asFacts(null), null);
+});
+
+test('an answer with a dropped closing brace is still read', () => {
+  const dropped = '{"pages": [{"document_type": "job_offer", "job_offer": {"parts": [{"name": "Basic {pay]"}], "annual_ctc": "6,00,000"}]}';
+  assert.equal(asFacts(readJson('```json\n' + dropped)).annual_ctc, '6,00,000');
+  assert.deepEqual(readJson('Here: {"a": [1, 2]} done'), { a: [1, 2] });
+  assert.equal(readJson('no page here'), null);
 });

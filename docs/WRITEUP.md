@@ -22,4 +22,4 @@
 
 **Privacy.** The server listens on this computer only, stores no audio and no papers, and keeps keys out of the browser. With Groq or the browser's speech service, audio leaves the device; the screen says which is in use. The app asks users to tell people it is listening.
 
-**Links.** Code: https://github.com/Anuj-ml/pakka . Live demo: https://anuj-ml.github.io/pakka/app/ . The demo has no server, so reading your own paper goes through BharatGen's Playground by hand, and live listening uses the browser's speech service.
+**Links.** Code: https://github.com/Anuj-ml/pakka . Live demo: https://anuj-ml-pakka.hf.space/app/ , where Patram 1.5 reads your own paper on a free shared GPU (a few pages per visitor per day); live listening uses the browser's speech service.

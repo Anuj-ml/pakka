@@ -3,6 +3,23 @@
 export const inr = (n) => '₹' + Math.round(n).toLocaleString('en-IN');
 const pct = (n) => (Math.round(n * 10) / 10).toFixed(1).replace(/\.0$/, '') + '%';
 
+/** The JSON inside a model's answer. It sometimes drops a closing bracket, so any that are owed get put back. */
+export function readJson(text) {
+  const s = String(text), from = s.indexOf('{'), to = s.lastIndexOf('}');
+  if (from < 0 || to < from) return null;
+  const owed = [];
+  let out = '', quoted = false;
+  for (let i = from; i <= to; i++) {
+    const c = s[i];
+    if (quoted) { if (c === '\\') { out += c + s[++i]; continue; } if (c === '"') quoted = false; }
+    else if (c === '"') quoted = true;
+    else if (c === '{' || c === '[') owed.push(c === '{' ? '}' : ']');
+    else if (c === '}' || c === ']') { while (owed.length && owed.at(-1) !== c) out += owed.pop(); owed.pop(); }
+    out += c;
+  }
+  try { return JSON.parse(out + owed.reverse().join('')); } catch { return null; }
+}
+
 /** The Playground answers {pages:[{document_type,...}]}; the downloaded model also answers {loan_offer:{...}, hospital_bill:null}, sometimes both at once. */
 export function asFacts(v) {
   const page = v?.pages?.[0] ?? v;

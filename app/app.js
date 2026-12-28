@@ -1,4 +1,4 @@
-import { seeThrough, inr, asFacts } from '../engine/truth.js';
+import { seeThrough, inr, asFacts, readJson } from '../engine/truth.js';
 import { hear } from '../engine/hear.js';
 import { judge, toWrite } from '../engine/pakka.js';
 import { PROMPT } from '../engine/prompt.js';
@@ -22,8 +22,7 @@ async function onSpace(blob) {
   const done = (await (await fetch(`/gradio_api/call/read/${event_id}`)).text()).match(/event: complete\ndata: (.*)/);
   if (!done) throw new Error('The free GPU is busy or used up for today. Try again later.');
   const { text = '', error } = JSON.parse(done[1])[0]; if (error) throw new Error(error);
-  let v; try { v = JSON.parse(text.slice(text.indexOf('{'), text.lastIndexOf('}') + 1)); } catch { v = null; }
-  const facts = asFacts(v); if (!facts) throw new Error('Patram could not make sense of this page. Try a flatter, brighter photo.');
+  const facts = asFacts(readJson(text)); if (!facts) throw new Error('Patram could not make sense of this page. Try a flatter, brighter photo.');
   return { facts };
 }
 
