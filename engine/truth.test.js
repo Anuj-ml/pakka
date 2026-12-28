@@ -70,6 +70,7 @@ test('a page is understood in either shape Patram answers in', () => {
   const want = { document_type: 'loan_offer', emi: '5,167' };
   assert.deepEqual(asFacts({ pages: [want] }), want);
   assert.deepEqual(asFacts({ loan_offer: { emi: '5,167' }, hospital_bill: null, job_offer: null }), want);
+  assert.deepEqual(asFacts({ pages: [{ document_type: 'loan_offer', loan_offer: { emi: '5,167' }, job_offer: null }] }), want);
   assert.equal(asFacts({ hello: 1 }), null);
   assert.equal(asFacts(null), null);
 });

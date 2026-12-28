@@ -3,12 +3,13 @@
 export const inr = (n) => '₹' + Math.round(n).toLocaleString('en-IN');
 const pct = (n) => (Math.round(n * 10) / 10).toFixed(1).replace(/\.0$/, '') + '%';
 
-/** The Playground answers {pages:[{document_type,...}]}; the downloaded model also answers {loan_offer:{...}, hospital_bill:null}. */
+/** The Playground answers {pages:[{document_type,...}]}; the downloaded model also answers {loan_offer:{...}, hospital_bill:null}, sometimes both at once. */
 export function asFacts(v) {
   const page = v?.pages?.[0] ?? v;
-  if (page?.document_type) return page;
-  const kind = ['loan_offer', 'hospital_bill', 'insurance_policy', 'job_offer'].find((k) => page?.[k]);
-  return kind ? { document_type: kind, ...page[kind] } : null;
+  const kind = page?.document_type ?? ['loan_offer', 'hospital_bill', 'insurance_policy', 'job_offer'].find((k) => page?.[k]);
+  if (!kind) return null;
+  const nested = page[kind]; // sometimes the fields sit one level down, under the type's own name
+  return nested ? { document_type: kind, ...nested } : page;
 }
 
 /** "₹ 1,00,000/-", "12% p.a.", "24 months" -> number. Anything without a number is null. */
