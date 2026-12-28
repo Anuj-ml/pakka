@@ -15,6 +15,18 @@ async function call(path, init) {
   const v = await r.json(); if (!r.ok) throw new Error(v.error); return v;
 }
 
+/* On the Hugging Face Space, Patram sits behind Gradio's queue: ask for a ticket, then wait for the answer. */
+async function onSpace(blob) {
+  const image = await new Promise((ok) => { const f = new FileReader(); f.onload = () => ok(f.result); f.readAsDataURL(blob); });
+  const { event_id } = await call('/gradio_api/call/read', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ data: [image] }) });
+  const done = (await (await fetch(`/gradio_api/call/read/${event_id}`)).text()).match(/event: complete\ndata: (.*)/);
+  if (!done) throw new Error('The free GPU is busy or used up for today. Try again later.');
+  const { text = '', error } = JSON.parse(done[1])[0]; if (error) throw new Error(error);
+  let v; try { v = JSON.parse(text.slice(text.indexOf('{'), text.lastIndexOf('}') + 1)); } catch { v = null; }
+  const facts = v?.pages?.[0] ?? v; if (!facts?.document_type) throw new Error('Patram could not make sense of this page. Try a flatter, brighter photo.');
+  return { facts };
+}
+
 const [samples, pitches, status] = await Promise.all([get('../papers/samples.json'), get('../voice/pitches.json'), call('/api/status').catch(() => ({}))]);
 const papers = new Map(samples.map((s) => [s.id, { ...s, src: `../papers/hd/${s.id}.jpg` }]));
 let hi = false, run = 0, stop = () => {};
@@ -172,7 +184,7 @@ async function pdfPage(doc, n) {
 function mine() {
   const me = run; let photo = null, turn = 0;
   $('#view').innerHTML = `<section class="mine"><div class="lead"><h1>${hi ? 'अपना कागज़ यहाँ रखिए' : 'Put your paper here'}</h1><p>${hi ? 'लोन, बीमा, नौकरी या अस्पताल के बिल का एक पन्ना: PDF या फ़ोटो। फ़ोटो लें तो कागज़ सीधा रखें, अच्छी रोशनी में।' : 'One page of a loan, policy, job offer or hospital bill, as a PDF or a photo. For a photo, lay it flat in good light.'}</p>
-      <p id="note">${status.patram ? 'Patram 1.5 reads it on the server you connected. Cover ID and account numbers first.' : 'Patram 1.5 is not connected to this computer yet, so you will need to run the page through BharatGen’s website yourself. We show you how once your file is in.'}</p>
+      <p id="note">${status.patram ? `Patram 1.5 reads it ${status.space ? 'right here; the picture is not saved' : 'on the server you connected'}. Cover ID and account numbers first.` : 'Patram 1.5 is not connected to this computer yet, so you will need to run the page through BharatGen’s website yourself. We show you how once your file is in.'}</p>
       <form class="hand-in" hidden><ol><li>Copy the instructions. <button type="button" class="btn" id="prompt">Copy</button></li><li>Run them with the same file in <a href="https://playground.bharatgen.com/vision/extract" target="_blank" rel="noopener noreferrer">BharatGen’s Playground</a>. It may use uploads for training, so cover names and numbers.</li><li><label for="json">Paste what it returns.</label><textarea id="json" required></textarea></li></ol><button class="btn first">Continue</button></form></div>
     <div class="give"><label class="drop"><input type="file" accept="application/pdf,image/*"><span>${hi ? 'PDF या फ़ोटो चुनिए' : 'Choose a PDF or a photo'}</span></label>
       <label class="btn first shoot">${hi ? 'कैमरे से फ़ोटो लीजिए' : 'Take a photo'}<input type="file" accept="image/*" capture="environment"></label>
@@ -182,7 +194,7 @@ function mine() {
     $('.hand-in').hidden = true; const d = $('.drop'); d.classList.add('has'); d.style.setProperty('--img', `url(${URL.createObjectURL(photo)})`);
     if (!status.patram) { $('.hand-in').hidden = false; return; }
     d.classList.add('reading'); $('#note').textContent = 'Patram is reading the page.';
-    try { const { facts } = await call('/api/read', { method: 'POST', headers: { 'content-type': 'image/jpeg' }, body: photo }); if (me === run) open(facts); } catch (e) { toast(e.message); $('.hand-in').hidden = false; } d.classList.remove('reading'); };
+    try { const { facts } = status.space ? await onSpace(photo) : await call('/api/read', { method: 'POST', headers: { 'content-type': 'image/jpeg' }, body: photo }); if (me === run) open(facts); } catch (e) { toast(e.message); $('.hand-in').hidden = false; } d.classList.remove('reading'); };
   const pick = async (file) => { if (!file) return; const sel = $('.pages select'); $('.pages').hidden = true;
     if (file.type !== 'application/pdf' && !/\.pdf$/i.test(file.name)) return use(() => shrink(file));
     let doc; try { doc = await openPdf(file); } catch (e) { return toast(e.message); } if (me !== run) return;
