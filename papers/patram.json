@@ -1,0 +1,135 @@
+[
+ {
+  "document_type": "loan_offer",
+  "loan_amount": "₹ 1,00,000",
+  "interest_rate": "12% p.a.",
+  "tenure_months": "24",
+  "emi": "₹ 5,167",
+  "processing_fee": "₹ 3,540",
+  "insurance_premium": "₹ 4,200",
+  "other_charges": "₹ 1,000",
+  "amount_disbursed": "₹ 90,760",
+  "prepayment_charge_percent": "5%"
+ },
+ {
+  "document_type": "loan_offer",
+  "loan_amount": "₹ 1,00,000",
+  "interest_rate": "18%",
+  "tenure_months": 24,
+  "emi": "₹ 4,992",
+  "processing_fee": "₹ 1,000",
+  "insurance_premium": null,
+  "other_charges": "None",
+  "amount_disbursed": "₹ 99,000",
+  "prepayment_charge_percent": null
+ },
+ {
+  "document_type": "hospital_bill",
+  "admission_date": "02/12/2026",
+  "discharge_date": "06/12/2026",
+  "items": [
+   {
+    "name": "Room rent",
+    "date": "02/12/2026",
+    "quantity": "4",
+    "rate": "4,500",
+    "amount": "18,000"
+   },
+   {
+    "name": "Doctor visits",
+    "date": "03/12/2026",
+    "quantity": "4",
+    "rate": "800",
+    "amount": "3,200"
+   },
+   {
+    "name": "CBC blood test",
+    "date": "03/12/2026",
+    "quantity": "1",
+    "rate": "650",
+    "amount": "650"
+   },
+   {
+    "name": "CBC blood test",
+    "date": "03/12/2026",
+    "quantity": "1",
+    "rate": "650",
+    "amount": "650"
+   },
+   {
+    "name": "Chest X-ray",
+    "date": "03/12/2026",
+    "quantity": "1",
+    "rate": "900",
+    "amount": "900"
+   },
+   {
+    "name": "IV fluid",
+    "date": "04/12/2026",
+    "quantity": "6",
+    "rate": "180",
+    "amount": "1,530"
+   },
+   {
+    "name": "Medicines",
+    "date": "05/12/2026",
+    "quantity": "1",
+    "rate": "7,340",
+    "amount": "7,340"
+   },
+   {
+    "name": "Nursing charges",
+    "date": "09/12/2026",
+    "quantity": "1",
+    "rate": "900",
+    "amount": "900"
+   }
+  ],
+  "printed_total": "₹ 34,170",
+  "advance_paid": "₹ 10,000",
+  "amount_payable": "₹ 34,170"
+ },
+ {
+  "document_type": "insurance_policy",
+  "sum_insured": "₹ 5,00,000",
+  "annual_premium": "₹ 14,800",
+  "room_rent_limit_per_day": "₹ 5,000",
+  "copay_percent": "20%",
+  "deductible": null,
+  "waiting_period_months": "36"
+ },
+ {
+  "document_type": "job_offer",
+  "annual_ctc": "₹ 6,00,000",
+  "components": [
+   {
+    "name": "Basic pay",
+    "annual_amount": "2,40,000"
+   },
+   {
+    "name": "House rent allowance",
+    "annual_amount": "96,000"
+   },
+   {
+    "name": "Performance bonus (variable)",
+    "annual_amount": "1,44,000"
+   },
+   {
+    "name": "Employer PF contribution",
+    "annual_amount": "48,000"
+   },
+   {
+    "name": "Gratuity",
+    "annual_amount": "36,000"
+   },
+   {
+    "name": "Group insurance",
+    "annual_amount": "36,000"
+   }
+  ],
+  "bond_amount": "₹ 2,00,000",
+  "bond_months": "24",
+  "notice_days_employee": "90",
+  "notice_days_company": "15"
+ }
+]
