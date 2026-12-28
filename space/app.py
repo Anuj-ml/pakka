@@ -81,4 +81,4 @@ mimetypes.add_type("text/javascript", ".mjs")
 for folder in ("app", "engine", "papers", "results", "voice"):
     server.mount(f"/{folder}", StaticFiles(directory=ROOT / folder, html=True), name=folder)
 
-server.launch()
+server.launch(ssr_mode=False)  # our own pages; Node SSR also hid the GPU function from ZeroGPU
