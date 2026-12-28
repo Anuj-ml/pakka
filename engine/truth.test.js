@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { seeThrough, yearlyRate, num } from './truth.js';
+import { seeThrough, yearlyRate, num, asFacts } from './truth.js';
 
 const codes = (r) => r.traps.map((t) => t.code).sort();
 
@@ -64,4 +64,12 @@ test('numbers are read in the ways Indian papers print them', () => {
   assert.equal(num('Rs. 5,166.67'), 5166.67);
   assert.equal(num('not stated'), null);
   assert.equal(num('2 years', 'months'), 24);
+});
+
+test('a page is understood in either shape Patram answers in', () => {
+  const want = { document_type: 'loan_offer', emi: '5,167' };
+  assert.deepEqual(asFacts({ pages: [want] }), want);
+  assert.deepEqual(asFacts({ loan_offer: { emi: '5,167' }, hospital_bill: null, job_offer: null }), want);
+  assert.equal(asFacts({ hello: 1 }), null);
+  assert.equal(asFacts(null), null);
 });

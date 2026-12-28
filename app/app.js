@@ -1,4 +1,4 @@
-import { seeThrough, inr } from '../engine/truth.js';
+import { seeThrough, inr, asFacts } from '../engine/truth.js';
 import { hear } from '../engine/hear.js';
 import { judge, toWrite } from '../engine/pakka.js';
 import { PROMPT } from '../engine/prompt.js';
@@ -23,7 +23,7 @@ async function onSpace(blob) {
   if (!done) throw new Error('The free GPU is busy or used up for today. Try again later.');
   const { text = '', error } = JSON.parse(done[1])[0]; if (error) throw new Error(error);
   let v; try { v = JSON.parse(text.slice(text.indexOf('{'), text.lastIndexOf('}') + 1)); } catch { v = null; }
-  const facts = v?.pages?.[0] ?? v; if (!facts?.document_type) throw new Error('Patram could not make sense of this page. Try a flatter, brighter photo.');
+  const facts = asFacts(v); if (!facts) throw new Error('Patram could not make sense of this page. Try a flatter, brighter photo.');
   return { facts };
 }
 
@@ -193,8 +193,8 @@ function mine() {
   const use = async (make) => { const mineTurn = ++turn; let blob; try { blob = await make(); } catch (e) { return toast(e.message); } if (me !== run || mineTurn !== turn) return; photo = blob;
     $('.hand-in').hidden = true; const d = $('.drop'); d.classList.add('has'); d.style.setProperty('--img', `url(${URL.createObjectURL(photo)})`);
     if (!status.patram) { $('.hand-in').hidden = false; return; }
-    d.classList.add('reading'); $('#note').textContent = 'Patram is reading the page.';
-    try { const { facts } = status.space ? await onSpace(photo) : await call('/api/read', { method: 'POST', headers: { 'content-type': 'image/jpeg' }, body: photo }); if (me === run) open(facts); } catch (e) { toast(e.message); $('.hand-in').hidden = false; } d.classList.remove('reading'); };
+    d.classList.add('reading'); const note = $('#note'), before = note.textContent; note.textContent = 'Patram is reading the page.';
+    try { const { facts } = status.space ? await onSpace(photo) : await call('/api/read', { method: 'POST', headers: { 'content-type': 'image/jpeg' }, body: photo }); if (me === run) open(facts); } catch (e) { toast(e.message); $('.hand-in').hidden = false; } note.textContent = before; d.classList.remove('reading'); };
   const pick = async (file) => { if (!file) return; const sel = $('.pages select'); $('.pages').hidden = true;
     if (file.type !== 'application/pdf' && !/\.pdf$/i.test(file.name)) return use(() => shrink(file));
     let doc; try { doc = await openPdf(file); } catch (e) { return toast(e.message); } if (me !== run) return;
@@ -202,7 +202,7 @@ function mine() {
   $$('.give input').forEach((i) => (i.onchange = () => { pick(i.files[0]); i.value = ''; }));
   $('.drop').ondragover = (e) => e.preventDefault(); $('.drop').ondrop = (e) => { e.preventDefault(); pick(e.dataTransfer.files[0]); };
   $('#prompt').onclick = () => navigator.clipboard.writeText(PROMPT).then(() => toast('Prompt copied'), () => toast('Could not copy.'));
-  $('.hand-in').onsubmit = (e) => { e.preventDefault(); try { const v = JSON.parse($('.hand-in textarea').value.replace(/^\s*```(json)?|```\s*$/g, '')); open(Array.isArray(v) ? v[0] : v.pages?.[0] ?? v); } catch { toast('That is not what Patram returns. Copy the whole result.'); } };
+  $('.hand-in').onsubmit = (e) => { e.preventDefault(); try { const v = JSON.parse($('.hand-in textarea').value.replace(/^\s*```(json)?|```\s*$/g, '')); open(asFacts(Array.isArray(v) ? v[0] : v) ?? {}); } catch { toast('That is not what Patram returns. Copy the whole result.'); } };
 }
 
 /* ---------- proof ---------- */

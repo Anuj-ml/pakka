@@ -7,6 +7,7 @@ import { extname, join, normalize, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { PROMPT } from './engine/prompt.js';
 import { INTENTS } from './engine/hear.js';
+import { asFacts } from './engine/truth.js';
 
 const root = fileURLToPath(new URL('.', import.meta.url));
 if (existsSync(join(root, '.env'))) process.loadEnvFile(join(root, '.env'));
@@ -43,8 +44,8 @@ const api = {
     const type = req.headers['content-type']; if (!/^image\/(jpeg|png|webp)$/.test(type ?? '')) throw new Oops(415, 'Use a JPG, PNG or WebP photo.');
     const image = `data:${type};base64,${(await body(req)).toString('base64')}`;
     const r = await ask(`${env.PATRAM_URL.replace(/\/$/, '')}/v1/chat/completions`, env.PATRAM_KEY, chat([{ role: 'user', content: [{ type: 'image_url', image_url: { url: image } }, { type: 'text', text: PROMPT }] }], { model: env.PATRAM_MODEL || 'bharatgenai/Patram1.5-7B', max_tokens: 1800 }), 'Patram', 180000);
-    const v = json(r.choices?.[0]?.message?.content), facts = v?.pages?.[0] ?? v;
-    if (!facts?.document_type) throw new Oops(422, 'Patram could not make sense of this page. Try a flatter, brighter photo.');
+    const v = json(r.choices?.[0]?.message?.content), facts = asFacts(v);
+    if (!facts) throw new Oops(422, 'Patram could not make sense of this page. Try a flatter, brighter photo.');
     return { facts };
   },
 
