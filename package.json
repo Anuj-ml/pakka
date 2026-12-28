@@ -1,0 +1,1 @@
+{ "name": "pakka", "private": true, "type": "module", "license": "MIT", "scripts": { "start": "node serve.mjs", "test": "node --test engine/*.test.js", "eval": "node tools/score.mjs && node tools/talk-set.mjs" } }

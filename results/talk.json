@@ -1,0 +1,16 @@
+{
+ "right": 100,
+ "promises": 410,
+ "false_alarms": 0,
+ "harmless": 80,
+ "languages": {
+  "English": 100,
+  "Hinglish": 100,
+  "Hindi": 100
+ },
+ "first": {
+  "right": 95.1,
+  "false_alarms": 0
+ },
+ "note": "The promise lines are typed ones we wrote ourselves."
+}

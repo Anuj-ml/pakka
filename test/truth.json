@@ -1,0 +1,1231 @@
+[
+ {
+  "id": "t01",
+  "who": "Lehar Capital",
+  "facts": {
+   "document_type": "loan_offer",
+   "loan_amount": 60000,
+   "interest_rate": 11,
+   "tenure_months": 30,
+   "emi": 2550,
+   "processing_fee": null,
+   "insurance_premium": null,
+   "other_charges": null,
+   "amount_disbursed": 60000,
+   "prepayment_charge_percent": null
+  }
+ },
+ {
+  "id": "t02",
+  "who": "Pragati Hospital",
+  "facts": {
+   "document_type": "hospital_bill",
+   "admission_date": "02/12/2026",
+   "discharge_date": "06/12/2026",
+   "items": [
+    {
+     "name": "Room rent",
+     "date": "02/12/2026",
+     "quantity": 4,
+     "rate": 6100,
+     "amount": 24400
+    },
+    {
+     "name": "Doctor visits",
+     "date": "03/12/2026",
+     "quantity": 5,
+     "rate": 500,
+     "amount": 2950
+    },
+    {
+     "name": "CBC blood test",
+     "date": "03/12/2026",
+     "quantity": 1,
+     "rate": 350,
+     "amount": 350
+    },
+    {
+     "name": "Ultrasound",
+     "date": "04/12/2026",
+     "quantity": 1,
+     "rate": 1800,
+     "amount": 1800
+    },
+    {
+     "name": "Dressing",
+     "date": "05/12/2026",
+     "quantity": 2,
+     "rate": 240,
+     "amount": 480
+    },
+    {
+     "name": "Medicines",
+     "date": "05/12/2026",
+     "quantity": 1,
+     "rate": 9215,
+     "amount": 9215
+    },
+    {
+     "name": "Nursing charges",
+     "date": "09/12/2026",
+     "quantity": 1,
+     "rate": 900,
+     "amount": 900
+    }
+   ],
+   "printed_total": 40095,
+   "advance_paid": null,
+   "amount_payable": 40095
+  }
+ },
+ {
+  "id": "t03",
+  "who": "Udaan Health Cover",
+  "facts": {
+   "document_type": "insurance_policy",
+   "sum_insured": 700000,
+   "annual_premium": 21400,
+   "room_rent_limit_per_day": 7500,
+   "copay_percent": 15,
+   "deductible": 10000,
+   "waiting_period_months": 12
+  }
+ },
+ {
+  "id": "t04",
+  "who": "Lehar Services",
+  "facts": {
+   "document_type": "job_offer",
+   "annual_ctc": 360000,
+   "components": [
+    {
+     "name": "Basic pay",
+     "annual_amount": 180000
+    },
+    {
+     "name": "House rent allowance",
+     "annual_amount": 90000
+    },
+    {
+     "name": "Special allowance",
+     "annual_amount": 90000
+    }
+   ],
+   "bond_amount": 50000,
+   "bond_months": 12,
+   "notice_days_employee": 90,
+   "notice_days_company": 15
+  }
+ },
+ {
+  "id": "t05",
+  "who": "Pragati Capital",
+  "facts": {
+   "document_type": "loan_offer",
+   "loan_amount": 250000,
+   "interest_rate": 13.5,
+   "tenure_months": 36,
+   "emi": 9757,
+   "processing_fee": null,
+   "insurance_premium": 1450,
+   "other_charges": 750,
+   "amount_disbursed": 247800,
+   "prepayment_charge_percent": null
+  }
+ },
+ {
+  "id": "t06",
+  "who": "Udaan Hospital",
+  "facts": {
+   "document_type": "hospital_bill",
+   "admission_date": "02/12/2026",
+   "discharge_date": "06/12/2026",
+   "items": [
+    {
+     "name": "Room rent",
+     "date": "02/12/2026",
+     "quantity": 4,
+     "rate": 6100,
+     "amount": 24400
+    },
+    {
+     "name": "Doctor visits",
+     "date": "03/12/2026",
+     "quantity": 5,
+     "rate": 500,
+     "amount": 2500
+    },
+    {
+     "name": "Urine test",
+     "date": "03/12/2026",
+     "quantity": 1,
+     "rate": 620,
+     "amount": 620
+    },
+    {
+     "name": "Urine test",
+     "date": "03/12/2026",
+     "quantity": 1,
+     "rate": 620,
+     "amount": 620
+    },
+    {
+     "name": "Ultrasound",
+     "date": "04/12/2026",
+     "quantity": 1,
+     "rate": 5200,
+     "amount": 5200
+    },
+    {
+     "name": "Dressing",
+     "date": "05/12/2026",
+     "quantity": 3,
+     "rate": 240,
+     "amount": 1170
+    },
+    {
+     "name": "Medicines",
+     "date": "05/12/2026",
+     "quantity": 1,
+     "rate": 6480,
+     "amount": 6480
+    }
+   ],
+   "printed_total": 40990,
+   "advance_paid": null,
+   "amount_payable": 40990
+  }
+ },
+ {
+  "id": "t07",
+  "who": "Udaan Health Cover",
+  "facts": {
+   "document_type": "insurance_policy",
+   "sum_insured": 1000000,
+   "annual_premium": 12650,
+   "room_rent_limit_per_day": null,
+   "copay_percent": null,
+   "deductible": 10000,
+   "waiting_period_months": null
+  }
+ },
+ {
+  "id": "t08",
+  "who": "Pragati Services",
+  "facts": {
+   "document_type": "job_offer",
+   "annual_ctc": 1250000,
+   "components": [
+    {
+     "name": "Basic pay",
+     "annual_amount": 625000
+    },
+    {
+     "name": "House rent allowance",
+     "annual_amount": 312500
+    },
+    {
+     "name": "Special allowance",
+     "annual_amount": 312500
+    }
+   ],
+   "bond_amount": null,
+   "bond_months": null,
+   "notice_days_employee": 90,
+   "notice_days_company": 15
+  }
+ },
+ {
+  "id": "t09",
+  "who": "Pragati Capital",
+  "facts": {
+   "document_type": "loan_offer",
+   "loan_amount": 150000,
+   "interest_rate": 16,
+   "tenure_months": 18,
+   "emi": 9428,
+   "processing_fee": null,
+   "insurance_premium": 3600,
+   "other_charges": null,
+   "amount_disbursed": 145800,
+   "prepayment_charge_percent": 6
+  }
+ },
+ {
+  "id": "t10",
+  "who": "Pragati Hospital",
+  "facts": {
+   "document_type": "hospital_bill",
+   "admission_date": "02/12/2026",
+   "discharge_date": "06/12/2026",
+   "items": [
+    {
+     "name": "Room rent",
+     "date": "02/12/2026",
+     "quantity": 4,
+     "rate": 6100,
+     "amount": 24400
+    },
+    {
+     "name": "Doctor visits",
+     "date": "03/12/2026",
+     "quantity": 5,
+     "rate": 700,
+     "amount": 3500
+    },
+    {
+     "name": "Urine test",
+     "date": "03/12/2026",
+     "quantity": 1,
+     "rate": 350,
+     "amount": 350
+    },
+    {
+     "name": "Urine test",
+     "date": "03/12/2026",
+     "quantity": 1,
+     "rate": 350,
+     "amount": 350
+    },
+    {
+     "name": "Ultrasound",
+     "date": "04/12/2026",
+     "quantity": 1,
+     "rate": 5200,
+     "amount": 5200
+    },
+    {
+     "name": "Dressing",
+     "date": "05/12/2026",
+     "quantity": 3,
+     "rate": 240,
+     "amount": 720
+    },
+    {
+     "name": "Medicines",
+     "date": "05/12/2026",
+     "quantity": 1,
+     "rate": 9215,
+     "amount": 9215
+    }
+   ],
+   "printed_total": 44235,
+   "advance_paid": null,
+   "amount_payable": 44235
+  }
+ },
+ {
+  "id": "t11",
+  "who": "Udaan Health Cover",
+  "facts": {
+   "document_type": "insurance_policy",
+   "sum_insured": 1000000,
+   "annual_premium": 8900,
+   "room_rent_limit_per_day": null,
+   "copay_percent": null,
+   "deductible": null,
+   "waiting_period_months": null
+  }
+ },
+ {
+  "id": "t12",
+  "who": "Pragati Services",
+  "facts": {
+   "document_type": "job_offer",
+   "annual_ctc": 360000,
+   "components": [
+    {
+     "name": "Basic pay",
+     "annual_amount": 162000
+    },
+    {
+     "name": "House rent allowance",
+     "annual_amount": 72000
+    },
+    {
+     "name": "Performance bonus (variable)",
+     "annual_amount": 72000
+    },
+    {
+     "name": "Employer PF contribution",
+     "annual_amount": 36000
+    },
+    {
+     "name": "Gratuity",
+     "annual_amount": 18000
+    }
+   ],
+   "bond_amount": null,
+   "bond_months": null,
+   "notice_days_employee": 30,
+   "notice_days_company": 15
+  }
+ },
+ {
+  "id": "t13",
+  "who": "Pragati Capital",
+  "facts": {
+   "document_type": "loan_offer",
+   "loan_amount": 250000,
+   "interest_rate": 13.5,
+   "tenure_months": 36,
+   "emi": 9757,
+   "processing_fee": 1770,
+   "insurance_premium": 3600,
+   "other_charges": null,
+   "amount_disbursed": 244630,
+   "prepayment_charge_percent": null
+  }
+ },
+ {
+  "id": "t14",
+  "who": "Pragati Hospital",
+  "facts": {
+   "document_type": "hospital_bill",
+   "admission_date": "02/12/2026",
+   "discharge_date": "06/12/2026",
+   "items": [
+    {
+     "name": "Room rent",
+     "date": "02/12/2026",
+     "quantity": 3,
+     "rate": 6100,
+     "amount": 18300
+    },
+    {
+     "name": "Doctor visits",
+     "date": "03/12/2026",
+     "quantity": 2,
+     "rate": 500,
+     "amount": 1000
+    },
+    {
+     "name": "Urine test",
+     "date": "03/12/2026",
+     "quantity": 1,
+     "rate": 350,
+     "amount": 350
+    },
+    {
+     "name": "Urine test",
+     "date": "03/12/2026",
+     "quantity": 1,
+     "rate": 350,
+     "amount": 350
+    },
+    {
+     "name": "CT scan",
+     "date": "04/12/2026",
+     "quantity": 1,
+     "rate": 5200,
+     "amount": 5200
+    },
+    {
+     "name": "Dressing",
+     "date": "05/12/2026",
+     "quantity": 3,
+     "rate": 240,
+     "amount": 720
+    },
+    {
+     "name": "Medicines",
+     "date": "05/12/2026",
+     "quantity": 1,
+     "rate": 3125,
+     "amount": 3125
+    }
+   ],
+   "printed_total": 29045,
+   "advance_paid": 5000,
+   "amount_payable": 24045
+  }
+ },
+ {
+  "id": "t15",
+  "who": "Lehar Health Cover",
+  "facts": {
+   "document_type": "insurance_policy",
+   "sum_insured": 1000000,
+   "annual_premium": 12650,
+   "room_rent_limit_per_day": null,
+   "copay_percent": 30,
+   "deductible": 10000,
+   "waiting_period_months": 12
+  }
+ },
+ {
+  "id": "t16",
+  "who": "Udaan Services",
+  "facts": {
+   "document_type": "job_offer",
+   "annual_ctc": 900000,
+   "components": [
+    {
+     "name": "Basic pay",
+     "annual_amount": 405000
+    },
+    {
+     "name": "House rent allowance",
+     "annual_amount": 180000
+    },
+    {
+     "name": "Performance bonus (variable)",
+     "annual_amount": 180000
+    },
+    {
+     "name": "Employer PF contribution",
+     "annual_amount": 90000
+    },
+    {
+     "name": "Gratuity",
+     "annual_amount": 45000
+    }
+   ],
+   "bond_amount": 125000,
+   "bond_months": 18,
+   "notice_days_employee": 30,
+   "notice_days_company": 30
+  }
+ },
+ {
+  "id": "t17",
+  "who": "Pragati Capital",
+  "facts": {
+   "document_type": "loan_offer",
+   "loan_amount": 75000,
+   "interest_rate": 16,
+   "tenure_months": 30,
+   "emi": 3050,
+   "processing_fee": 4130,
+   "insurance_premium": null,
+   "other_charges": 750,
+   "amount_disbursed": 69520,
+   "prepayment_charge_percent": null
+  }
+ },
+ {
+  "id": "t18",
+  "who": "Lehar Hospital",
+  "facts": {
+   "document_type": "hospital_bill",
+   "admission_date": "02/12/2026",
+   "discharge_date": "06/12/2026",
+   "items": [
+    {
+     "name": "Room rent",
+     "date": "02/12/2026",
+     "quantity": 3,
+     "rate": 6100,
+     "amount": 18300
+    },
+    {
+     "name": "Doctor visits",
+     "date": "03/12/2026",
+     "quantity": 5,
+     "rate": 700,
+     "amount": 3500
+    },
+    {
+     "name": "ECG",
+     "date": "03/12/2026",
+     "quantity": 1,
+     "rate": 350,
+     "amount": 350
+    },
+    {
+     "name": "CT scan",
+     "date": "04/12/2026",
+     "quantity": 1,
+     "rate": 5200,
+     "amount": 5200
+    },
+    {
+     "name": "CT scan",
+     "date": "04/12/2026",
+     "quantity": 1,
+     "rate": 5200,
+     "amount": 5200
+    },
+    {
+     "name": "Dressing",
+     "date": "05/12/2026",
+     "quantity": 2,
+     "rate": 240,
+     "amount": 930
+    },
+    {
+     "name": "Medicines",
+     "date": "05/12/2026",
+     "quantity": 1,
+     "rate": 6480,
+     "amount": 6480
+    },
+    {
+     "name": "Nursing charges",
+     "date": "09/12/2026",
+     "quantity": 1,
+     "rate": 900,
+     "amount": 900
+    }
+   ],
+   "printed_total": 41360,
+   "advance_paid": 5000,
+   "amount_payable": 36360
+  }
+ },
+ {
+  "id": "t19",
+  "who": "Udaan Health Cover",
+  "facts": {
+   "document_type": "insurance_policy",
+   "sum_insured": 1000000,
+   "annual_premium": 21400,
+   "room_rent_limit_per_day": null,
+   "copay_percent": null,
+   "deductible": 10000,
+   "waiting_period_months": null
+  }
+ },
+ {
+  "id": "t20",
+  "who": "Lehar Services",
+  "facts": {
+   "document_type": "job_offer",
+   "annual_ctc": 480000,
+   "components": [
+    {
+     "name": "Basic pay",
+     "annual_amount": 192000
+    },
+    {
+     "name": "Special allowance",
+     "annual_amount": 144000
+    },
+    {
+     "name": "Performance bonus (variable)",
+     "annual_amount": 72000
+    },
+    {
+     "name": "Employer PF contribution",
+     "annual_amount": 33600
+    },
+    {
+     "name": "Group insurance",
+     "annual_amount": 38400
+    }
+   ],
+   "bond_amount": 50000,
+   "bond_months": 18,
+   "notice_days_employee": 30,
+   "notice_days_company": 30
+  }
+ },
+ {
+  "id": "t21",
+  "who": "Udaan Capital",
+  "facts": {
+   "document_type": "loan_offer",
+   "loan_amount": 60000,
+   "interest_rate": 16,
+   "tenure_months": 30,
+   "emi": 2800,
+   "processing_fee": null,
+   "insurance_premium": 1450,
+   "other_charges": 750,
+   "amount_disbursed": 57800,
+   "prepayment_charge_percent": null
+  }
+ },
+ {
+  "id": "t22",
+  "who": "Lehar Hospital",
+  "facts": {
+   "document_type": "hospital_bill",
+   "admission_date": "02/12/2026",
+   "discharge_date": "06/12/2026",
+   "items": [
+    {
+     "name": "Room rent",
+     "date": "02/12/2026",
+     "quantity": 3,
+     "rate": 3800,
+     "amount": 11400
+    },
+    {
+     "name": "Doctor visits",
+     "date": "03/12/2026",
+     "quantity": 5,
+     "rate": 700,
+     "amount": 3500
+    },
+    {
+     "name": "Urine test",
+     "date": "03/12/2026",
+     "quantity": 1,
+     "rate": 620,
+     "amount": 620
+    },
+    {
+     "name": "Ultrasound",
+     "date": "04/12/2026",
+     "quantity": 1,
+     "rate": 1800,
+     "amount": 1800
+    },
+    {
+     "name": "Dressing",
+     "date": "05/12/2026",
+     "quantity": 3,
+     "rate": 240,
+     "amount": 720
+    },
+    {
+     "name": "Medicines",
+     "date": "05/12/2026",
+     "quantity": 1,
+     "rate": 3125,
+     "amount": 3125
+    }
+   ],
+   "printed_total": 21165,
+   "advance_paid": null,
+   "amount_payable": 21165
+  }
+ },
+ {
+  "id": "t23",
+  "who": "Pragati Health Cover",
+  "facts": {
+   "document_type": "insurance_policy",
+   "sum_insured": 300000,
+   "annual_premium": 12650,
+   "room_rent_limit_per_day": null,
+   "copay_percent": null,
+   "deductible": 10000,
+   "waiting_period_months": 48
+  }
+ },
+ {
+  "id": "t24",
+  "who": "Udaan Services",
+  "facts": {
+   "document_type": "job_offer",
+   "annual_ctc": 900000,
+   "components": [
+    {
+     "name": "Basic pay",
+     "annual_amount": 450000
+    },
+    {
+     "name": "House rent allowance",
+     "annual_amount": 225000
+    },
+    {
+     "name": "Special allowance",
+     "annual_amount": 225000
+    }
+   ],
+   "bond_amount": null,
+   "bond_months": null,
+   "notice_days_employee": 30,
+   "notice_days_company": 15
+  }
+ },
+ {
+  "id": "t25",
+  "who": "Pragati Capital",
+  "facts": {
+   "document_type": "loan_offer",
+   "loan_amount": 250000,
+   "interest_rate": 16,
+   "tenure_months": 36,
+   "emi": 10278,
+   "processing_fee": 4130,
+   "insurance_premium": 1450,
+   "other_charges": 750,
+   "amount_disbursed": 243670,
+   "prepayment_charge_percent": null
+  }
+ },
+ {
+  "id": "t26",
+  "who": "Kiran Hospital",
+  "facts": {
+   "document_type": "hospital_bill",
+   "admission_date": "02/12/2026",
+   "discharge_date": "06/12/2026",
+   "items": [
+    {
+     "name": "Room rent",
+     "date": "02/12/2026",
+     "quantity": 3,
+     "rate": 3800,
+     "amount": 11400
+    },
+    {
+     "name": "Doctor visits",
+     "date": "03/12/2026",
+     "quantity": 5,
+     "rate": 700,
+     "amount": 3500
+    },
+    {
+     "name": "Urine test",
+     "date": "03/12/2026",
+     "quantity": 1,
+     "rate": 480,
+     "amount": 480
+    },
+    {
+     "name": "Urine test",
+     "date": "03/12/2026",
+     "quantity": 1,
+     "rate": 480,
+     "amount": 480
+    },
+    {
+     "name": "CT scan",
+     "date": "04/12/2026",
+     "quantity": 1,
+     "rate": 1800,
+     "amount": 1800
+    },
+    {
+     "name": "Dressing",
+     "date": "05/12/2026",
+     "quantity": 3,
+     "rate": 240,
+     "amount": 720
+    },
+    {
+     "name": "Medicines",
+     "date": "05/12/2026",
+     "quantity": 1,
+     "rate": 3125,
+     "amount": 3125
+    }
+   ],
+   "printed_total": 21505,
+   "advance_paid": 5000,
+   "amount_payable": 21505
+  }
+ },
+ {
+  "id": "t27",
+  "who": "Udaan Health Cover",
+  "facts": {
+   "document_type": "insurance_policy",
+   "sum_insured": 1000000,
+   "annual_premium": 21400,
+   "room_rent_limit_per_day": 6000,
+   "copay_percent": null,
+   "deductible": 10000,
+   "waiting_period_months": 12
+  }
+ },
+ {
+  "id": "t28",
+  "who": "Kiran Services",
+  "facts": {
+   "document_type": "job_offer",
+   "annual_ctc": 480000,
+   "components": [
+    {
+     "name": "Basic pay",
+     "annual_amount": 216000
+    },
+    {
+     "name": "House rent allowance",
+     "annual_amount": 96000
+    },
+    {
+     "name": "Performance bonus (variable)",
+     "annual_amount": 96000
+    },
+    {
+     "name": "Employer PF contribution",
+     "annual_amount": 48000
+    },
+    {
+     "name": "Gratuity",
+     "annual_amount": 24000
+    }
+   ],
+   "bond_amount": null,
+   "bond_months": null,
+   "notice_days_employee": 60,
+   "notice_days_company": 15
+  }
+ },
+ {
+  "id": "t29",
+  "who": "Lehar Capital",
+  "facts": {
+   "document_type": "loan_offer",
+   "loan_amount": 60000,
+   "interest_rate": 13.5,
+   "tenure_months": 30,
+   "emi": 2368,
+   "processing_fee": 999,
+   "insurance_premium": 1450,
+   "other_charges": null,
+   "amount_disbursed": 57551,
+   "prepayment_charge_percent": null
+  }
+ },
+ {
+  "id": "t30",
+  "who": "Lehar Hospital",
+  "facts": {
+   "document_type": "hospital_bill",
+   "admission_date": "02/12/2026",
+   "discharge_date": "06/12/2026",
+   "items": [
+    {
+     "name": "Room rent",
+     "date": "02/12/2026",
+     "quantity": 4,
+     "rate": 6100,
+     "amount": 24400
+    },
+    {
+     "name": "Doctor visits",
+     "date": "03/12/2026",
+     "quantity": 5,
+     "rate": 500,
+     "amount": 2500
+    },
+    {
+     "name": "CBC blood test",
+     "date": "03/12/2026",
+     "quantity": 1,
+     "rate": 620,
+     "amount": 620
+    },
+    {
+     "name": "CBC blood test",
+     "date": "03/12/2026",
+     "quantity": 1,
+     "rate": 620,
+     "amount": 620
+    },
+    {
+     "name": "Ultrasound",
+     "date": "04/12/2026",
+     "quantity": 1,
+     "rate": 1800,
+     "amount": 1800
+    },
+    {
+     "name": "Dressing",
+     "date": "05/12/2026",
+     "quantity": 2,
+     "rate": 240,
+     "amount": 480
+    },
+    {
+     "name": "Medicines",
+     "date": "05/12/2026",
+     "quantity": 1,
+     "rate": 6480,
+     "amount": 6480
+    }
+   ],
+   "printed_total": 36900,
+   "advance_paid": null,
+   "amount_payable": 36900
+  }
+ },
+ {
+  "id": "t31",
+  "who": "Kiran Health Cover",
+  "facts": {
+   "document_type": "insurance_policy",
+   "sum_insured": 300000,
+   "annual_premium": 8900,
+   "room_rent_limit_per_day": null,
+   "copay_percent": null,
+   "deductible": null,
+   "waiting_period_months": 12
+  }
+ },
+ {
+  "id": "t32",
+  "who": "Lehar Services",
+  "facts": {
+   "document_type": "job_offer",
+   "annual_ctc": 360000,
+   "components": [
+    {
+     "name": "Basic pay",
+     "annual_amount": 162000
+    },
+    {
+     "name": "House rent allowance",
+     "annual_amount": 72000
+    },
+    {
+     "name": "Performance bonus (variable)",
+     "annual_amount": 72000
+    },
+    {
+     "name": "Employer PF contribution",
+     "annual_amount": 36000
+    },
+    {
+     "name": "Gratuity",
+     "annual_amount": 18000
+    }
+   ],
+   "bond_amount": null,
+   "bond_months": null,
+   "notice_days_employee": 90,
+   "notice_days_company": 30
+  }
+ },
+ {
+  "id": "t33",
+  "who": "Kiran Capital",
+  "facts": {
+   "document_type": "loan_offer",
+   "loan_amount": 150000,
+   "interest_rate": 16,
+   "tenure_months": 36,
+   "emi": 5274,
+   "processing_fee": null,
+   "insurance_premium": null,
+   "other_charges": 750,
+   "amount_disbursed": 148650,
+   "prepayment_charge_percent": null
+  }
+ },
+ {
+  "id": "t34",
+  "who": "Kiran Hospital",
+  "facts": {
+   "document_type": "hospital_bill",
+   "admission_date": "02/12/2026",
+   "discharge_date": "06/12/2026",
+   "items": [
+    {
+     "name": "Room rent",
+     "date": "02/12/2026",
+     "quantity": 4,
+     "rate": 3800,
+     "amount": 15200
+    },
+    {
+     "name": "Doctor visits",
+     "date": "03/12/2026",
+     "quantity": 5,
+     "rate": 500,
+     "amount": 2500
+    },
+    {
+     "name": "Urine test",
+     "date": "03/12/2026",
+     "quantity": 1,
+     "rate": 350,
+     "amount": 350
+    },
+    {
+     "name": "Ultrasound",
+     "date": "04/12/2026",
+     "quantity": 1,
+     "rate": 1800,
+     "amount": 1800
+    },
+    {
+     "name": "Dressing",
+     "date": "05/12/2026",
+     "quantity": 2,
+     "rate": 240,
+     "amount": 480
+    },
+    {
+     "name": "Medicines",
+     "date": "05/12/2026",
+     "quantity": 1,
+     "rate": 3125,
+     "amount": 3125
+    }
+   ],
+   "printed_total": 23455,
+   "advance_paid": null,
+   "amount_payable": 23455
+  }
+ },
+ {
+  "id": "t35",
+  "who": "Lehar Health Cover",
+  "facts": {
+   "document_type": "insurance_policy",
+   "sum_insured": 700000,
+   "annual_premium": 12650,
+   "room_rent_limit_per_day": null,
+   "copay_percent": null,
+   "deductible": 10000,
+   "waiting_period_months": null
+  }
+ },
+ {
+  "id": "t36",
+  "who": "Kiran Services",
+  "facts": {
+   "document_type": "job_offer",
+   "annual_ctc": 360000,
+   "components": [
+    {
+     "name": "Basic pay",
+     "annual_amount": 144000
+    },
+    {
+     "name": "Special allowance",
+     "annual_amount": 108000
+    },
+    {
+     "name": "Performance bonus (variable)",
+     "annual_amount": 54000
+    },
+    {
+     "name": "Employer PF contribution",
+     "annual_amount": 25200
+    },
+    {
+     "name": "Group insurance",
+     "annual_amount": 28800
+    }
+   ],
+   "bond_amount": 125000,
+   "bond_months": 12,
+   "notice_days_employee": 60,
+   "notice_days_company": 15
+  }
+ },
+ {
+  "id": "t37",
+  "who": "Kiran Capital",
+  "facts": {
+   "document_type": "loan_offer",
+   "loan_amount": 250000,
+   "interest_rate": 9,
+   "tenure_months": 30,
+   "emi": 10208,
+   "processing_fee": null,
+   "insurance_premium": 3600,
+   "other_charges": null,
+   "amount_disbursed": 245800,
+   "prepayment_charge_percent": 6
+  }
+ },
+ {
+  "id": "t38",
+  "who": "Kiran Hospital",
+  "facts": {
+   "document_type": "hospital_bill",
+   "admission_date": "02/12/2026",
+   "discharge_date": "06/12/2026",
+   "items": [
+    {
+     "name": "Room rent",
+     "date": "02/12/2026",
+     "quantity": 4,
+     "rate": 2200,
+     "amount": 8800
+    },
+    {
+     "name": "Doctor visits",
+     "date": "03/12/2026",
+     "quantity": 5,
+     "rate": 500,
+     "amount": 2500
+    },
+    {
+     "name": "CBC blood test",
+     "date": "03/12/2026",
+     "quantity": 1,
+     "rate": 480,
+     "amount": 480
+    },
+    {
+     "name": "CT scan",
+     "date": "04/12/2026",
+     "quantity": 1,
+     "rate": 5200,
+     "amount": 5200
+    },
+    {
+     "name": "Dressing",
+     "date": "05/12/2026",
+     "quantity": 2,
+     "rate": 240,
+     "amount": 480
+    },
+    {
+     "name": "Medicines",
+     "date": "05/12/2026",
+     "quantity": 1,
+     "rate": 6480,
+     "amount": 6480
+    },
+    {
+     "name": "Nursing charges",
+     "date": "09/12/2026",
+     "quantity": 1,
+     "rate": 900,
+     "amount": 900
+    }
+   ],
+   "printed_total": 25340,
+   "advance_paid": 5000,
+   "amount_payable": 25340
+  }
+ },
+ {
+  "id": "t39",
+  "who": "Lehar Health Cover",
+  "facts": {
+   "document_type": "insurance_policy",
+   "sum_insured": 300000,
+   "annual_premium": 12650,
+   "room_rent_limit_per_day": 6000,
+   "copay_percent": null,
+   "deductible": null,
+   "waiting_period_months": null
+  }
+ },
+ {
+  "id": "t40",
+  "who": "Lehar Services",
+  "facts": {
+   "document_type": "job_offer",
+   "annual_ctc": 900000,
+   "components": [
+    {
+     "name": "Basic pay",
+     "annual_amount": 405000
+    },
+    {
+     "name": "House rent allowance",
+     "annual_amount": 180000
+    },
+    {
+     "name": "Performance bonus (variable)",
+     "annual_amount": 180000
+    },
+    {
+     "name": "Employer PF contribution",
+     "annual_amount": 90000
+    },
+    {
+     "name": "Gratuity",
+     "annual_amount": 45000
+    }
+   ],
+   "bond_amount": 50000,
+   "bond_months": 12,
+   "notice_days_employee": 90,
+   "notice_days_company": 30
+  }
+ }
+]

@@ -1,0 +1,47 @@
+{
+ "loan": {"who":"Rohit","role":"Loan agent, Chamak Finance","voice":"hm_omega","lines":[
+  "Congratulations! Your loan is approved.",
+  "Interest is just twelve percent.",
+  "And there are no hidden charges, I promise.",
+  "You get the full one lakh in your account today.",
+  "Insurance? That is optional, it is your choice.",
+  "EMI is only five thousand one hundred and sixty seven a month.",
+  "You can close the loan any time, no penalty at all.",
+  "After six months I will reduce your rate myself.",
+  "So, just sign here."]},
+ "loan-hi": {"paper":"loan","who":"Rohit","role":"लोन एजेंट, चमक फाइनेंस","voice":"hm_omega","lang":"hi","lines":[
+  "बधाई हो! आपका लोन पास हो गया है।",
+  "ब्याज सिर्फ बारह प्रतिशत है।",
+  "कोई छुपा हुआ चार्ज नहीं है।",
+  "पूरे एक लाख आपके खाते में आएंगे।",
+  "लोन कभी भी बंद कीजिए, कोई चार्ज नहीं।",
+  "छह महीने बाद मैं खुद रेट कम करवा दूँगा, भरोसा रखिए।",
+  "बस यहाँ साइन कर दीजिए।"]},
+ "hospital": {"who":"Meera","role":"Billing desk, Nilgagan Hospital","voice":"hf_alpha","lines":[
+  "Your bill is ready.",
+  "The total payable is thirty four thousand one hundred and seventy rupees.",
+  "Nothing is billed twice, we check every line.",
+  "Your advance is already adjusted.",
+  "It only covers the days you stayed.",
+  "The total is correct, the computer does it.",
+  "Insurance will refund everything within seven days, definitely.",
+  "Cash or card?"]},
+ "insurance": {"who":"Kavita","role":"Agent, Chhatri Health Cover","voice":"hf_beta","lines":[
+  "This is our best seller.",
+  "Your family is covered for five lakh rupees.",
+  "It is one hundred percent cashless.",
+  "Take any room you like, even private.",
+  "Your diabetes is covered from day one.",
+  "The premium is fourteen thousand eight hundred a year.",
+  "And I will get you a free health checkup every year, guaranteed.",
+  "Shall I fill in the form?"]},
+ "job": {"who":"Vikram","role":"Recruiter, Tezpath Services","voice":"hm_psi","lines":[
+  "Welcome to the family!",
+  "Your package is six lakh a year.",
+  "That is fifty thousand a month in hand.",
+  "The bonus is guaranteed, everyone gets it.",
+  "There is no bond, do not worry.",
+  "The notice period is just thirty days.",
+  "And you get a promotion after one year, for sure.",
+  "Can you sign today?"]}
+}

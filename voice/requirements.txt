@@ -1,0 +1,4 @@
+faster-whisper==1.2.1
+av<16
+kokoro-onnx
+soundfile

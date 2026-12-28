@@ -1,0 +1,1071 @@
+[
+ {
+  "document_type": "loan_offer",
+  "loan_amount": "₹ 60,000",
+  "interest_rate": "11% p.a.",
+  "tenure_months": "30 months",
+  "emi": "₹ 2,550",
+  "processing_fee": null,
+  "insurance_premium": null,
+  "other_charges": null,
+  "amount_disbursed": "₹ 60,000",
+  "prepayment_charge_percent": null
+ },
+ {
+  "document_type": "hospital_bill",
+  "admission_date": "02/12/2026",
+  "discharge_date": "06/12/2026",
+  "items": [
+   {
+    "name": "Room rent",
+    "date": "02/12/2026",
+    "quantity": "4",
+    "rate": "6,100",
+    "amount": "24,400"
+   },
+   {
+    "name": "Doctor visits",
+    "date": "03/12/2026",
+    "quantity": "5",
+    "rate": "500",
+    "amount": "2,950"
+   },
+   {
+    "name": "CBC blood test",
+    "date": "03/12/2026",
+    "quantity": "1",
+    "rate": "350",
+    "amount": "350"
+   },
+   {
+    "name": "Ultrasound",
+    "date": "04/12/2026",
+    "quantity": "1",
+    "rate": "1,800",
+    "amount": "1,800"
+   },
+   {
+    "name": "Dressing",
+    "date": "05/12/2026",
+    "quantity": "2",
+    "rate": "240",
+    "amount": "480"
+   },
+   {
+    "name": "Medicines",
+    "date": "05/12/2026",
+    "quantity": "1",
+    "rate": "9,215",
+    "amount": "9,215"
+   },
+   {
+    "name": "Nursing charges",
+    "date": "09/12/2026",
+    "quantity": "1",
+    "rate": "900",
+    "amount": "900"
+   }
+  ],
+  "printed_total": "₹ 40,095",
+  "advance_paid": null,
+  "amount_payable": "₹ 40,095"
+ },
+ {
+  "document_type": "insurance_policy",
+  "sum_insured": "₹ 7,00,000",
+  "annual_premium": "₹ 21,400",
+  "room_rent_limit_per_day": "₹ 7,500",
+  "copay_percent": "15%",
+  "deductible": "₹ 10,000",
+  "waiting_period_months": "12"
+ },
+ {
+  "document_type": "job_offer",
+  "annual_ctc": "₹ 3,60,000",
+  "components": [
+   {
+    "name": "Basic pay",
+    "annual_amount": "1,80,000"
+   },
+   {
+    "name": "House rent allowance",
+    "annual_amount": "90,000"
+   },
+   {
+    "name": "Special allowance",
+    "annual_amount": "90,000"
+   }
+  ],
+  "bond_amount": "₹ 50,000",
+  "bond_months": "12",
+  "notice_days_employee": "90",
+  "notice_days_company": "15"
+ },
+ {
+  "document_type": "loan_offer",
+  "loan_amount": "₹ 2,50,000",
+  "interest_rate": "13.5% per annum",
+  "tenure_months": 36,
+  "emi": "₹ 9,757",
+  "processing_fee": null,
+  "insurance_premium": "₹ 1,450",
+  "other_charges": "₹ 750",
+  "amount_disbursed (net amount the borrower receives)": "₹ 2,47,800",
+  "prepayment_charge_percent": null
+ },
+ {
+  "document_type": "hospital_bill",
+  "admission_date": "02/12/2026",
+  "discharge_date": "06/12/2026",
+  "items": [
+   {
+    "name": "Room rent",
+    "date": "02/12/2026",
+    "quantity": "4",
+    "rate": "6,100",
+    "amount": "24,400"
+   },
+   {
+    "name": "Doctor visits",
+    "date": "03/12/2026",
+    "quantity": "5",
+    "rate": "500",
+    "amount": "2,500"
+   },
+   {
+    "name": "Urine test",
+    "date": "03/12/2026",
+    "quantity": "1",
+    "rate": "620",
+    "amount": "620"
+   },
+   {
+    "name": "Urine test",
+    "date": "03/12/2026",
+    "quantity": "1",
+    "rate": "620",
+    "amount": "620"
+   },
+   {
+    "name": "Ultrasound",
+    "date": "04/12/2026",
+    "quantity": "1",
+    "rate": "5,200",
+    "amount": "5,200"
+   },
+   {
+    "name": "Dressing",
+    "date": "05/12/2026",
+    "quantity": "3",
+    "rate": "240",
+    "amount": "1,170"
+   },
+   {
+    "name": "Medicines",
+    "date": "05/12/2026",
+    "quantity": "1",
+    "rate": "6,480",
+    "amount": "6,480"
+   }
+  ],
+  "printed_total": "₹ 40,990",
+  "advance_paid": null,
+  "amount_payable": "₹ 40,990"
+ },
+ {
+  "document_type": "insurance_policy",
+  "sum_insured": "₹ 10,00,000",
+  "annual_premium": "₹ 12,650",
+  "room_rent_limit_per_day": "No limit",
+  "copay_percent": "Nil",
+  "deductible": "₹ 10,000",
+  "waiting_period_months": "None"
+ },
+ {
+  "document_type": "job_offer",
+  "annual_ctc": "12,50,000",
+  "components": [
+   {
+    "name": "Basic pay",
+    "annual_amount": "6,25,000"
+   },
+   {
+    "name": "House rent allowance",
+    "annual_amount": "3,12,500"
+   },
+   {
+    "name": "Special allowance",
+    "annual_amount": "3,12,500"
+   }
+  ],
+  "bond_amount": null,
+  "bond_months": null,
+  "notice_days_employee": "90",
+  "notice_days_company": "15"
+ },
+ {
+  "document_type": "loan_offer",
+  "loan_amount": "₹ 1,50,000",
+  "interest_rate": "16% p.a.",
+  "tenure_months": "18 months",
+  "emi": "₹ 9,428",
+  "processing_fee": null,
+  "insurance_premium": "₹ 3,600",
+  "other_charges": null,
+  "amount_disbursed": "₹ 1,45,800",
+  "prepayment_charge_percent": "6%"
+ },
+ {
+  "document_type": "hospital_bill",
+  "admission_date": "02/12/2026",
+  "discharge_date": "06/12/2026",
+  "items": [
+   {
+    "name": "Room rent",
+    "date": "02/12/2026",
+    "quantity": "4",
+    "rate": "6,100",
+    "amount": "24,400"
+   },
+   {
+    "name": "Doctor visits",
+    "date": "03/12/2026",
+    "quantity": "5",
+    "rate": "700",
+    "amount": "3,500"
+   },
+   {
+    "name": "Urine test",
+    "date": "03/12/2026",
+    "quantity": "1",
+    "rate": "350",
+    "amount": "350"
+   },
+   {
+    "name": "Urine test",
+    "date": "03/12/2026",
+    "quantity": "1",
+    "rate": "350",
+    "amount": "350"
+   },
+   {
+    "name": "Ultrasound",
+    "date": "04/12/2026",
+    "quantity": "1",
+    "rate": "5,200",
+    "amount": "5,200"
+   },
+   {
+    "name": "Dressing",
+    "date": "05/12/2026",
+    "quantity": "3",
+    "rate": "240",
+    "amount": "720"
+   },
+   {
+    "name": "Medicines",
+    "date": "05/12/2026",
+    "quantity": "1",
+    "rate": "9,215",
+    "amount": "9,215"
+   }
+  ],
+  "printed_total": "₹ 44,235",
+  "advance_paid": null,
+  "amount_payable": "₹ 44,235"
+ },
+ {
+  "document_type": "insurance_policy",
+  "sum_insured": "₹ 10,00,000",
+  "annual_premium": "₹ 8,900",
+  "room_rent_limit_per_day": null,
+  "copay_percent": null,
+  "deductible": null,
+  "waiting_period_months": null
+ },
+ {
+  "document_type": "job_offer",
+  "annual_ctc": "₹ 3,60,000",
+  "components": [
+   {
+    "name": "Basic pay",
+    "annual_amount": "1,62,000"
+   },
+   {
+    "name": "House rent allowance",
+    "annual_amount": "72,000"
+   },
+   {
+    "name": "Performance bonus (variable)",
+    "annual_amount": "72,000"
+   },
+   {
+    "name": "Employer PF contribution",
+    "annual_amount": "36,000"
+   },
+   {
+    "name": "Gratuity",
+    "annual_amount": "18,000"
+   }
+  ],
+  "bond_amount": null,
+  "bond_months": null,
+  "notice_days_employee": "30",
+  "notice_days_company": "15"
+ },
+ {
+  "document_type": "loan_offer",
+  "loan_amount": "₹ 2,50,000",
+  "interest_rate": "13.5% per annum",
+  "tenure_months": 36,
+  "emi": "₹ 9,757",
+  "processing_fee": "₹ 1,770",
+  "insurance_premium": "₹ 3,600",
+  "other_charges": null,
+  "amount_disbursed": "₹ 2,44,630",
+  "prepayment_charge_percent": null
+ },
+ {
+  "document_type": "hospital_bill",
+  "admission_date": "02/12/2026",
+  "discharge_date": "06/12/2026",
+  "items": [
+   {
+    "name": "Room rent",
+    "date": "02/12/2026",
+    "quantity": "3",
+    "rate": "6,100",
+    "amount": "18,300"
+   },
+   {
+    "name": "Doctor visits",
+    "date": "03/12/2026",
+    "quantity": "2",
+    "rate": "500",
+    "amount": "1,000"
+   },
+   {
+    "name": "Urine test",
+    "date": "03/12/2026",
+    "quantity": "1",
+    "rate": "350",
+    "amount": "350"
+   },
+   {
+    "name": "Urine test",
+    "date": "03/12/2026",
+    "quantity": "1",
+    "rate": "350",
+    "amount": "350"
+   },
+   {
+    "name": "CT scan",
+    "date": "04/12/2026",
+    "quantity": "1",
+    "rate": "5,200",
+    "amount": "5,200"
+   },
+   {
+    "name": "Dressing",
+    "date": "05/12/2026",
+    "quantity": "3",
+    "rate": "240",
+    "amount": "720"
+   },
+   {
+    "name": "Medicines",
+    "date": "05/12/2026",
+    "quantity": "1",
+    "rate": "3,125",
+    "amount": "3,125"
+   }
+  ],
+  "printed_total": "₹ 29,045",
+  "advance_paid": "₹ 5,000",
+  "amount_payable": "₹ 24,045"
+ },
+ {
+  "document_type": "insurance_policy",
+  "sum_insured": "₹ 10,00,000",
+  "annual_premium": "₹ 12,650",
+  "room_rent_limit_per_day": "No limit",
+  "copay_percent": "30%",
+  "deductible": "₹ 10,000",
+  "waiting_period_months": "12"
+ },
+ {
+  "document_type": "job_offer",
+  "annual_ctc": "₹ 9,00,000",
+  "components": [
+   {
+    "name": "Basic pay",
+    "annual_amount": "4,05,000"
+   },
+   {
+    "name": "House rent allowance",
+    "annual_amount": "1,80,000"
+   },
+   {
+    "name": "Performance bonus (variable)",
+    "annual_amount": "1,80,000"
+   },
+   {
+    "name": "Employer PF contribution",
+    "annual_amount": "90,000"
+   },
+   {
+    "name": "Gratuity",
+    "annual_amount": "45,000"
+   }
+  ],
+  "bond_amount": "₹ 1,25,000",
+  "bond_months": "18",
+  "notice_days_employee": "30",
+  "notice_days_company": "30"
+ },
+ {
+  "document_type": "loan_offer",
+  "loan_amount": "₹ 75,000",
+  "interest_rate": "16% p.a.",
+  "tenure_months": "30 months",
+  "emi": "₹ 3,050",
+  "processing_fee": "₹ 4,130",
+  "insurance_premium": null,
+  "other_charges": "₹ 750",
+  "amount_disbursed": "₹ 69,520",
+  "prepayment_charge_percent": null
+ },
+ {
+  "document_type": "hospital_bill",
+  "admission_date": "02/12/2026",
+  "discharge_date": "06/12/2026",
+  "items": [
+   {
+    "name": "Room rent",
+    "date": "02/12/2026",
+    "quantity": "3",
+    "rate": "6,100",
+    "amount": "18,300"
+   },
+   {
+    "name": "Doctor visits",
+    "date": "03/12/2026",
+    "quantity": "5",
+    "rate": "700",
+    "amount": "3,500"
+   },
+   {
+    "name": "ECG",
+    "date": "03/12/2026",
+    "quantity": "1",
+    "rate": "350",
+    "amount": "350"
+   },
+   {
+    "name": "CT scan",
+    "date": "04/12/2026",
+    "quantity": "1",
+    "rate": "5,200",
+    "amount": "5,200"
+   },
+   {
+    "name": "CT scan",
+    "date": "04/12/2026",
+    "quantity": "1",
+    "rate": "5,200",
+    "amount": "5,200"
+   },
+   {
+    "name": "Dressing",
+    "date": "05/12/2026",
+    "quantity": "2",
+    "rate": "240",
+    "amount": "930"
+   },
+   {
+    "name": "Medicines",
+    "date": "05/12/2026",
+    "quantity": "1",
+    "rate": "6,480",
+    "amount": "6,480"
+   },
+   {
+    "name": "Nursing charges",
+    "date": "09/12/2026",
+    "quantity": "1",
+    "rate": "900",
+    "amount": "900"
+   }
+  ],
+  "printed_total": "₹ 41,360",
+  "advance_paid": "₹ 5,000",
+  "amount_payable": "₹ 36,360"
+ },
+ {
+  "document_type": "insurance_policy",
+  "sum_insured": "₹ 10,00,000",
+  "annual_premium": "₹ 21,400",
+  "room_rent_limit_per_day": null,
+  "copay_percent": null,
+  "deductible": "₹ 10,000",
+  "waiting_period_months": null
+ },
+ {
+  "document_type": "job_offer",
+  "annual_ctc": "₹ 4,80,000",
+  "components": [
+   {
+    "name": "Basic pay",
+    "annual_amount": "1,92,000"
+   },
+   {
+    "name": "Special allowance",
+    "annual_amount": "1,44,000"
+   },
+   {
+    "name": "Performance bonus (variable)",
+    "annual_amount": "72,000"
+   },
+   {
+    "name": "Employer PF contribution",
+    "annual_amount": "33,600"
+   },
+   {
+    "name": "Group insurance",
+    "annual_amount": "38,400"
+   }
+  ],
+  "bond_amount": "₹ 50,000",
+  "bond_months": "18",
+  "notice_days_employee": "30",
+  "notice_days_company": "30"
+ },
+ {
+  "document_type": "loan_offer",
+  "loan_amount": "₹ 60,000",
+  "interest_rate": "16% per annum",
+  "tenure_months": "30",
+  "emi": "₹ 2,800",
+  "processing_fee": null,
+  "insurance_premium": "₹ 1,450",
+  "other_charges": "₹ 750",
+  "amount_disbursed": "₹ 57,800",
+  "prepayment_charge_percent": null
+ },
+ {
+  "document_type": "hospital_bill",
+  "admission_date": "02/12/2026",
+  "discharge_date": "06/12/2026",
+  "items": [
+   {
+    "name": "Room rent",
+    "date": "02/12/2026",
+    "quantity": "3",
+    "rate": "3,800",
+    "amount": "11,400"
+   },
+   {
+    "name": "Doctor visits",
+    "date": "03/12/2026",
+    "quantity": "5",
+    "rate": "700",
+    "amount": "3,500"
+   },
+   {
+    "name": "Urine test",
+    "date": "03/12/2026",
+    "quantity": "1",
+    "rate": "620",
+    "amount": "620"
+   },
+   {
+    "name": "Ultrasound",
+    "date": "04/12/2026",
+    "quantity": "1",
+    "rate": "1,800",
+    "amount": "1,800"
+   },
+   {
+    "name": "Dressing",
+    "date": "05/12/2026",
+    "quantity": "3",
+    "rate": "240",
+    "amount": "720"
+   },
+   {
+    "name": "Medicines",
+    "date": "05/12/2026",
+    "quantity": "1",
+    "rate": "3,125",
+    "amount": "3,125"
+   }
+  ],
+  "printed_total": "₹ 21,165",
+  "advance_paid": null,
+  "amount_payable": "₹ 21,165"
+ },
+ {
+  "document_type": "insurance_policy",
+  "sum_insured": "₹ 3,00,000",
+  "annual_premium": "₹ 12,650",
+  "room_rent_limit_per_day": "No limit",
+  "copay_percent": "Nil",
+  "deductible": "₹ 10,000",
+  "waiting_period_months": "48"
+ },
+ {
+  "document_type": "job_offer",
+  "annual_ctc": "9,00,000",
+  "components": [
+   {
+    "name": "Basic pay",
+    "annual_amount": "4,50,000"
+   },
+   {
+    "name": "House rent allowance",
+    "annual_amount": "2,25,000"
+   },
+   {
+    "name": "Special allowance",
+    "annual_amount": "2,25,000"
+   }
+  ],
+  "bond_amount": null,
+  "bond_months": null,
+  "notice_days_employee": "30",
+  "notice_days_company": "15"
+ },
+ {
+  "document_type": "loan_offer",
+  "loan_amount": "₹ 2,50,000",
+  "interest_rate": "16% p.a.",
+  "tenure_months": "36 months",
+  "emi": "₹ 10,278",
+  "processing_fee": "₹ 4,130",
+  "insurance_premium": "₹ 1,450",
+  "other_charges": "₹ 750",
+  "amount_disbursed": "₹ 2,43,670",
+  "prepayment_charge_percent": null
+ },
+ {
+  "document_type": "hospital_bill",
+  "admission_date": "02/12/2026",
+  "discharge_date": "06/12/2026",
+  "items": [
+   {
+    "name": "Room rent",
+    "date": "02/12/2026",
+    "quantity": "3",
+    "rate": "3,800",
+    "amount": "11,400"
+   },
+   {
+    "name": "Doctor visits",
+    "date": "03/12/2026",
+    "quantity": "5",
+    "rate": "700",
+    "amount": "3,500"
+   },
+   {
+    "name": "Urine test",
+    "date": "03/12/2026",
+    "quantity": "1",
+    "rate": "480",
+    "amount": "480"
+   },
+   {
+    "name": "Urine test",
+    "date": "03/12/2026",
+    "quantity": "1",
+    "rate": "480",
+    "amount": "480"
+   },
+   {
+    "name": "CT scan",
+    "date": "04/12/2026",
+    "quantity": "1",
+    "rate": "1,800",
+    "amount": "1,800"
+   },
+   {
+    "name": "Dressing",
+    "date": "05/12/2026",
+    "quantity": "3",
+    "rate": "240",
+    "amount": "720"
+   },
+   {
+    "name": "Medicines",
+    "date": "05/12/2026",
+    "quantity": "1",
+    "rate": "3,125",
+    "amount": "3,125"
+   }
+  ],
+  "printed_total": "₹ 21,505",
+  "advance_paid": "₹ 5,000",
+  "amount_payable": "₹ 21,505"
+ },
+ {
+  "document_type": "insurance_policy",
+  "sum_insured": "₹ 10,00,000",
+  "annual_premium": "₹ 21,400",
+  "room_rent_limit_per_day": "₹ 6,000",
+  "copay_percent": null,
+  "deductible": "₹ 10,000",
+  "waiting_period_months": "12"
+ },
+ {
+  "document_type": "job_offer",
+  "annual_ctc": "₹ 4,80,000",
+  "components": [
+   {
+    "name": "Basic pay",
+    "annual_amount": "2,16,000"
+   },
+   {
+    "name": "House rent allowance",
+    "annual_amount": "96,000"
+   },
+   {
+    "name": "Performance bonus (variable)",
+    "annual_amount": "96,000"
+   },
+   {
+    "name": "Employer PF contribution",
+    "annual_amount": "48,000"
+   },
+   {
+    "name": "Gratuity",
+    "annual_amount": "24,000"
+   }
+  ],
+  "bond_amount": null,
+  "bond_months": null,
+  "notice_days_employee": "60",
+  "notice_days_company": "15"
+ },
+ {
+  "document_type": "loan_offer",
+  "loan_amount": "₹ 60,000",
+  "interest_rate": "13.5% per annum",
+  "tenure_months": "30",
+  "emi": "₹ 2,368",
+  "processing_fee": "₹ 999",
+  "insurance_premium": "₹ 1,450",
+  "other_charges": null,
+  "amount_disbursed": "₹ 57,551",
+  "prepayment_charge_percent": null
+ },
+ {
+  "document_type": "hospital_bill",
+  "admission_date": "02/12/2026",
+  "discharge_date": "06/12/2026",
+  "items": [
+   {
+    "name": "Room rent",
+    "date": "02/12/2026",
+    "quantity": "4",
+    "rate": "6,100",
+    "amount": "24,400"
+   },
+   {
+    "name": "Doctor visits",
+    "date": "03/12/2026",
+    "quantity": "5",
+    "rate": "500",
+    "amount": "2,500"
+   },
+   {
+    "name": "CBC blood test",
+    "date": "03/12/2026",
+    "quantity": "1",
+    "rate": "620",
+    "amount": "620"
+   },
+   {
+    "name": "CBC blood test",
+    "date": "03/12/2026",
+    "quantity": "1",
+    "rate": "620",
+    "amount": "620"
+   },
+   {
+    "name": "Ultrasound",
+    "date": "04/12/2026",
+    "quantity": "1",
+    "rate": "1,800",
+    "amount": "1,800"
+   },
+   {
+    "name": "Dressing",
+    "date": "05/12/2026",
+    "quantity": "2",
+    "rate": "240",
+    "amount": "480"
+   },
+   {
+    "name": "Medicines",
+    "date": "05/12/2026",
+    "quantity": "1",
+    "rate": "6,480",
+    "amount": "6,480"
+   }
+  ],
+  "printed_total": "₹ 36,900",
+  "advance_paid": null,
+  "amount_payable": "₹ 36,900"
+ },
+ {
+  "document_type": "insurance_policy",
+  "sum_insured": "₹ 3,00,000",
+  "annual_premium": "₹ 8,900",
+  "room_rent_limit_per_day": "No limit",
+  "copay_percent": "Nil",
+  "deductible": null,
+  "waiting_period_months": "12"
+ },
+ {
+  "document_type": "job_offer",
+  "annual_ctc": "₹ 3,60,000",
+  "components": [
+   {
+    "name": "Basic pay",
+    "annual_amount": "1,62,000"
+   },
+   {
+    "name": "House rent allowance",
+    "annual_amount": "72,000"
+   },
+   {
+    "name": "Performance bonus (variable)",
+    "annual_amount": "72,000"
+   },
+   {
+    "name": "Employer PF contribution",
+    "annual_amount": "36,000"
+   },
+   {
+    "name": "Gratuity",
+    "annual_amount": "18,000"
+   }
+  ],
+  "bond_amount": null,
+  "bond_months": null,
+  "notice_days_employee": "90",
+  "notice_days_company": "30"
+ },
+ {
+  "document_type": "loan_offer",
+  "loan_amount": "₹ 1,50,000",
+  "interest_rate": "16% p.a.",
+  "tenure_months": "36 months",
+  "emi": "₹ 5,274",
+  "processing_fee": null,
+  "insurance_premium": null,
+  "other_charges": "₹ 750",
+  "amount_disbursed": "₹ 1,48,650",
+  "prepayment_charge_percent": null
+ },
+ {
+  "document_type": "hospital_bill",
+  "admission_date": "02/12/2026",
+  "discharge_date": "06/12/2026",
+  "items": [
+   {
+    "name": "Room rent",
+    "date": "02/12/2026",
+    "quantity": "4",
+    "rate": "3,800",
+    "amount": "15,200"
+   },
+   {
+    "name": "Doctor visits",
+    "date": "03/12/2026",
+    "quantity": "5",
+    "rate": "500",
+    "amount": "2,500"
+   },
+   {
+    "name": "Urine test",
+    "date": "03/12/2026",
+    "quantity": "1",
+    "rate": "350",
+    "amount": "350"
+   },
+   {
+    "name": "Ultrasound",
+    "date": "04/12/2026",
+    "quantity": "1",
+    "rate": "1,800",
+    "amount": "1,800"
+   },
+   {
+    "name": "Dressing",
+    "date": "05/12/2026",
+    "quantity": "2",
+    "rate": "240",
+    "amount": "480"
+   },
+   {
+    "name": "Medicines",
+    "date": "05/12/2026",
+    "quantity": "1",
+    "rate": "3,125",
+    "amount": "3,125"
+   }
+  ],
+  "printed_total": "₹ 23,455",
+  "advance_paid": null,
+  "amount_payable": "₹ 23,455"
+ },
+ {
+  "document_type": "insurance_policy",
+  "sum_insured": "₹ 7,00,000",
+  "annual_premium": "₹ 12,650",
+  "room_rent_limit_per_day": null,
+  "copay_percent": null,
+  "deductible": "₹ 10,000",
+  "waiting_period_months": null
+ },
+ {
+  "document_type": "job_offer",
+  "annual_ctc": "₹ 3,60,000",
+  "components": [
+   {
+    "name": "Basic pay",
+    "annual_amount": "1,44,000"
+   },
+   {
+    "name": "Special allowance",
+    "annual_amount": "1,08,000"
+   },
+   {
+    "name": "Performance bonus (variable)",
+    "annual_amount": "54,000"
+   },
+   {
+    "name": "Employer PF contribution",
+    "annual_amount": "25,200"
+   },
+   {
+    "name": "Group insurance",
+    "annual_amount": "28,800"
+   }
+  ],
+  "bond_amount": "₹ 1,25,000",
+  "bond_months": "12",
+  "notice_days_employee": "60",
+  "notice_days_company": "15"
+ },
+ {
+  "document_type": "loan_offer",
+  "loan_amount": "₹ 2,50,000",
+  "interest_rate": "9% per annum",
+  "tenure_months": "30",
+  "emi": "₹ 10,208",
+  "processing_fee": null,
+  "insurance_premium": "₹ 3,600",
+  "other_charges": null,
+  "amount_disbursed": "₹ 2,45,800",
+  "prepayment_charge_percent": "6%"
+ },
+ {
+  "document_type": "hospital_bill",
+  "admission_date": "02/12/2026",
+  "discharge_date": "06/12/2026",
+  "items": [
+   {
+    "name": "Room rent",
+    "date": "02/12/2026",
+    "quantity": "4",
+    "rate": "2,200",
+    "amount": "8,800"
+   },
+   {
+    "name": "Doctor visits",
+    "date": "03/12/2026",
+    "quantity": "5",
+    "rate": "500",
+    "amount": "2,500"
+   },
+   {
+    "name": "CBC blood test",
+    "date": "03/12/2026",
+    "quantity": "1",
+    "rate": "480",
+    "amount": "480"
+   },
+   {
+    "name": "CT scan",
+    "date": "04/12/2026",
+    "quantity": "1",
+    "rate": "5,200",
+    "amount": "5,200"
+   },
+   {
+    "name": "Dressing",
+    "date": "05/12/2026",
+    "quantity": "2",
+    "rate": "240",
+    "amount": "480"
+   },
+   {
+    "name": "Medicines",
+    "date": "05/12/2026",
+    "quantity": "1",
+    "rate": "6,480",
+    "amount": "6,480"
+   },
+   {
+    "name": "Nursing charges",
+    "date": "09/12/2026",
+    "quantity": "1",
+    "rate": "900",
+    "amount": "900"
+   }
+  ],
+  "printed_total": "₹ 25,340",
+  "advance_paid": "₹ 5,000",
+  "amount_payable": "₹ 25,340"
+ },
+ {
+  "document_type": "insurance_policy",
+  "sum_insured": "₹ 3,00,000",
+  "annual_premium": "₹ 12,650",
+  "room_rent_limit_per_day": "₹ 6,000",
+  "copay_percent": null,
+  "deductible": null,
+  "waiting_period_months": null
+ },
+ {
+  "document_type": "job_offer",
+  "annual_ctc": "9,00,000",
+  "components": [
+   {
+    "name": "Basic pay",
+    "annual_amount": "4,05,000"
+   },
+   {
+    "name": "House rent allowance",
+    "annual_amount": "1,80,000"
+   },
+   {
+    "name": "Performance bonus (variable)",
+    "annual_amount": "1,80,000"
+   },
+   {
+    "name": "Employer PF contribution",
+    "annual_amount": "90,000"
+   },
+   {
+    "name": "Gratuity",
+    "annual_amount": "45,000"
+   }
+  ],
+  "bond_amount": "50,000",
+  "bond_months": "12",
+  "notice_days_employee": "90",
+  "notice_days_company": "30"
+ }
+]
